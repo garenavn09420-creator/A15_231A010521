@@ -31,6 +31,20 @@ public class MenuService {
         danhSach.add(new MonAn(ten, gia, anh, "Mon chinh"));
     }
 
+    public boolean capNhatGia(String ten, int giaMoi) {
+        for (MonAn m : danhSach) {
+            if (m.ten.equalsIgnoreCase(ten)) {
+                m.gia = giaMoi;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public boolean xoaMonAn(String ten) {
+        return danhSach.removeIf(m -> m.ten.equalsIgnoreCase(ten));
+    }
+
     public List<MonAn> layTatCa() {
         return new ArrayList<>(danhSach);
     }
