@@ -8,7 +8,7 @@
 
 | Thành viên | MSSV | Vai trò | Nhánh phụ trách | Số commit (`git shortlog -sn --all`) | Sản phẩm đã merge vào `main` |
 |---|---|---|---|---:|---|
-| Lê Hoàng Thiện Nhân | `231A010521` | Nhóm trưởng · Thư ký · Android & Git Lead | `main`, `feat/quan-ly-mon-an`, `feat/loc-va-tim-kiem`, `docs/sprint-review-va-kich-ban` | **16** | `.gitignore` chuẩn Android, `MenuService` + `MenuTest` (đã gỡ xung đột thật), `BienBanSprint.md`, `KichBanDemo.md`, `PhanCongVaDongGop.md` |
+| Lê Hoàng Thiện Nhân | `231A010521` | Nhóm trưởng · Thư ký · Android & Git Lead | `main`, `feat/quan-ly-mon-an`, `feat/loc-va-tim-kiem`, `docs/sprint-review-va-kich-ban` | **17** | `.gitignore` chuẩn Android, `MenuService` + `MenuTest` (đã gỡ xung đột thật), `BienBanSprint.md`, `KichBanDemo.md`, `PhanCongVaDongGop.md` |
 
 > *Ghi chú:* Trong phạm vi bài thực hành cá nhân `A15_231A010521`, sinh viên thực hành trọn vẹn toàn bộ chu trình làm việc nhóm trên 3 nhánh tách biệt và tạo đủ ≥ 15 commit sạch theo quy ước Conventional Commits (`chore:`, `feat:`, `fix:`, `test:`, `docs:`, `merge:`).
 

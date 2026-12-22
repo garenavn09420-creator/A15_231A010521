@@ -41,8 +41,8 @@
 
 | Chỉ số | Giá trị |
 |---|---|
-| Tổng số commit trong repo `A15_231A010521` | **16 commit** (≥ 15 commit theo yêu cầu tối thiểu) |
-| Số commit của từng người (`git shortlog -sn --all`) | Lê Hoàng Thiện Nhân (`231A010521`): **16 commit** |
+| Tổng số commit trong repo `A15_231A010521` | **17 commit** (≥ 15 commit theo yêu cầu tối thiểu) |
+| Số commit của từng người (`git shortlog -sn --all`) | Lê Hoàng Thiện Nhân (`231A010521`): **17 commit** |
 | Số nhánh tính năng / tài liệu đã merge vào `main` | **3 nhánh** (`feat/quan-ly-mon-an`, `feat/loc-va-tim-kiem`, `docs/sprint-review-va-kich-ban`) |
 | Số xung đột thật đã tạo & gỡ sạch | **1 xung đột** tại `src/MenuService.java` (commit `f7a0500`) |
 | Số màn hình Android đã xong / tổng số dự kiến | **8 / 8 màn hình** (chuỗi Lab A4–A13) |
