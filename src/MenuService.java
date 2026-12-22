@@ -2,13 +2,13 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Dịch vụ quản lý thực đơn cho hệ thống đồ án INT4211 (dùng thực hành nhánh & gỡ xung đột Git).
+ * Dịch vụ quản lý thực đơn cho hệ thống đồ án INT4211.
  */
 public class MenuService {
 
     public static class MonAn {
         public final String ten;
-        public final int gia;
+        public int gia;
         public final String anh;
         public final String danhMuc;
 
@@ -27,8 +27,22 @@ public class MenuService {
 
     private final List<MonAn> danhSach = new ArrayList<>();
 
-    public void themMonAn(String ten, int gia) {
-        danhSach.add(new MonAn(ten, gia, "default.jpg", "Mon chinh"));
+    public void themMonAn(String ten, int gia, String anh) {
+        danhSach.add(new MonAn(ten, gia, anh, "Mon chinh"));
+    }
+
+    public boolean capNhatGia(String ten, int giaMoi) {
+        for (MonAn m : danhSach) {
+            if (m.ten.equalsIgnoreCase(ten)) {
+                m.gia = giaMoi;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public boolean xoaMonAn(String ten) {
+        return danhSach.removeIf(m -> m.ten.equalsIgnoreCase(ten));
     }
 
     public List<MonAn> layTatCa() {
