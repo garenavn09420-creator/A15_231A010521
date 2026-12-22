@@ -1,0 +1,41 @@
+# .gitignore cho dự án Android — đặt ở THƯ MỤC GỐC của repo.
+# Chặn thư mục build/ (hàng nghìn tệp sinh tự động), local.properties
+# và tuyệt đối không cho lọt kho khóa ký (*.jks, keystore.properties).
+
+# ------------------------------------------------ Gradle & build
+*.iml
+.gradle/
+/local.properties
+/build/
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ------------------------------------------------ Android Studio
+.idea/
+*.hprof
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# ------------------------------------------------ Bí mật
+# KHÔNG BAO GIỜ commit kho khóa ký và mật khẩu của nó.
+# Lỡ commit một lần là coi như lộ, phải tạo khóa mới.
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+/app/src/main/assets/api_keys.properties
+
+# ------------------------------------------------ Hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
