@@ -3,6 +3,7 @@ import java.util.List;
 
 /**
  * Dịch vụ quản lý thực đơn cho hệ thống đồ án INT4211.
+ * Đã gỡ xung đột bằng cách gộp cả tham số ảnh (feat/quan-ly-mon-an) và danh mục (feat/loc-va-tim-kiem).
  */
 public class MenuService {
 
@@ -27,8 +28,23 @@ public class MenuService {
 
     private final List<MonAn> danhSach = new ArrayList<>();
 
-    public void themMonAn(String ten, int gia, String danhMuc) {
-        danhSach.add(new MonAn(ten, gia, "default.jpg", danhMuc));
+    /** Gộp cả hai nhánh: nhận đầy đủ tên, giá, ảnh và danh mục. */
+    public void themMonAn(String ten, int gia, String anh, String danhMuc) {
+        danhSach.add(new MonAn(ten, gia, anh, danhMuc));
+    }
+
+    public boolean capNhatGia(String ten, int giaMoi) {
+        for (MonAn m : danhSach) {
+            if (m.ten.equalsIgnoreCase(ten)) {
+                m.gia = giaMoi;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public boolean xoaMonAn(String ten) {
+        return danhSach.removeIf(m -> m.ten.equalsIgnoreCase(ten));
     }
 
     public List<MonAn> timKiemTheoTen(String tuKhoa) {
