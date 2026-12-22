@@ -31,6 +31,27 @@ public class MenuService {
         danhSach.add(new MonAn(ten, gia, "default.jpg", danhMuc));
     }
 
+    public List<MonAn> timKiemTheoTen(String tuKhoa) {
+        List<MonAn> kq = new ArrayList<>();
+        String q = tuKhoa == null ? "" : tuKhoa.trim().toLowerCase();
+        for (MonAn m : danhSach) {
+            if (m.ten.toLowerCase().contains(q)) {
+                kq.add(m);
+            }
+        }
+        return kq;
+    }
+
+    public List<MonAn> locTheoGiaToiDa(int giaMax) {
+        List<MonAn> kq = new ArrayList<>();
+        for (MonAn m : danhSach) {
+            if (m.gia <= giaMax) {
+                kq.add(m);
+            }
+        }
+        return kq;
+    }
+
     public List<MonAn> layTatCa() {
         return new ArrayList<>(danhSach);
     }
